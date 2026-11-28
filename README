@@ -1,0 +1,4 @@
+kata
+====
+
+nix run --accept-flake-config 'github:kata-bin/kata#imrdiff' -- --help
