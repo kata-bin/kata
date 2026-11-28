@@ -90,16 +90,16 @@
       darwinModules.default = module;
 
       # `nix develop` provides a shell containing development tools.
-      devShell = forAllSystems (
-        {
-          system,
-          pkgs,
-        }:
-        pkgs.mkShell {
-          buildInputs = with pkgs; [
-            go_1_27
-          ];
-        }
-      );
+      # devShell = forAllSystems (
+      #   {
+      #     system,
+      #     pkgs,
+      #   }:
+      #   pkgs.mkShell {
+      #     buildInputs = with pkgs; [
+      #       go_1_27
+      #     ];
+      #   }
+      # );
     };
 }
